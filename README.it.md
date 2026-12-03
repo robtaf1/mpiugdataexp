@@ -222,6 +222,12 @@ la somma della colonna `Record` corrisponde al dettaglio e a `items.csv`.
 Per aggiornare report precedenti usare **Apri / rigenera report offline**:
 HTML, CSV e riepilogo vengono ricalcolati dalle pagine originali, senza login.
 
+### Esempi
+
+Esempi sanificati (tenant, utenti e siti fittizi) si trovano in
+[`samples`](samples): [`repositories.csv`](samples/repositories.csv),
+[`items.csv`](samples/items.csv) e [`report.html`](samples/report.html).
+
 ## Copertura reale e limiti
 
 - **Repository rilevati da Purview**, non inventario amministrativo di tutti

@@ -1,0 +1,5 @@
+"Workload";"Kind";"Repository";"Records"
+"SharePoint";"Origin reported by Purview";"https://contoso.sharepoint.com/sites/ContosoTeam";"8"
+"Copilot";"Origin reported by Purview";"user2@contoso.com";"5"
+"Copilot";"Origin reported by Purview";"user1@contoso.com";"5"
+"OneDrive";"Origin reported by Purview";"https://contoso-my.sharepoint.com/personal/user2_contoso_com";"2"

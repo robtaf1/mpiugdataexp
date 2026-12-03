@@ -211,6 +211,12 @@ the sum of the `Records` column matches the detail and `items.csv`.
 To refresh earlier reports use **Open / regenerate offline report**:
 HTML, CSV and summary are recomputed from the original pages, without sign-in.
 
+### Samples
+
+Sanitized examples (fictional tenant, users and sites) are in
+[`samples`](samples): [`repositories.csv`](samples/repositories.csv),
+[`items.csv`](samples/items.csv) and [`report.html`](samples/report.html).
+
 ## Actual coverage and limits
 
 - **Repositories detected by Purview**, not an administrative inventory of all

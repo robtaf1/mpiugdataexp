@@ -16,7 +16,7 @@ A community project of the **Microsoft Purview Italian User Group**.
 
 ### 1. Catalogs
 
-![MPIUG - Data Explorer: Catalogs tab](docs/images/catalogs.png)
+![MPIUG - Data Explorer: Catalogs tab](docs/images/catalogs-v2.png)
 
 After sign-in the tab lists the tenant's Sensitive Information Types, sensitivity
 labels, retention labels and retention policies. Filter by **Type**, search live
@@ -25,7 +25,7 @@ the summary.
 
 ### 2. Analysis / export
 
-![MPIUG - Data Explorer: Analysis / export tab](docs/images/analysis-export.png)
+![MPIUG - Data Explorer: Analysis / export tab](docs/images/analysis-export-v2.png)
 
 Choose the tag, workload (SharePoint, OneDrive, Exchange Online, Teams or All),
 optional site/UPN and confidence, then export every page of Content Explorer
@@ -33,14 +33,14 @@ results to a local folder, with progress, pause between pages and resume.
 
 ### 3. Report
 
-![MPIUG - Data Explorer: Report tab](docs/images/report.png)
+![MPIUG - Data Explorer: Report tab](docs/images/report-v2.png)
 
 Shows the report generated from the export: totals per workload, locations and
 files, with CSV and HTML output that can be regenerated offline.
 
 ### 4. Summary Information Protection
 
-![MPIUG - Data Explorer: Summary Information Protection tab](docs/images/summary-information-protection.png)
+![MPIUG - Data Explorer: Summary Information Protection tab](docs/images/summary-information-protection-v2.png)
 
 For the checked SITs, shows per-workload item counts and the sensitivity labels
 found on a sample of the records, and saves the result as CSV/HTML.
